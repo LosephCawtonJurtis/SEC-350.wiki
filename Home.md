@@ -1,5 +1,7 @@
 ### Access vSphere: https://vcenter01.cyber.local/
 
+### Access ip assignments/passwords spread sheet: https://docs.google.com/spreadsheets/d/13TscwXTPDMZbWl0KO3qu4mLgk5xA7K0eHqFb7-4mDdQ/edit?usp=sharing
+
 [Course Syllabus](https://docs.google.com/document/d/18lrpuUsx4J7UD8VLpM9uTmdhf9aDecbhwm-gWax2MnM/edit?usp=sharing)
 
 [["Road Warrior" linux laptop Rw01]]
