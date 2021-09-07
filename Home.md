@@ -6,7 +6,7 @@
 
 [Course Syllabus](https://docs.google.com/document/d/18lrpuUsx4J7UD8VLpM9uTmdhf9aDecbhwm-gWax2MnM/edit?usp=sharing)
 
-[["Road Warrior" linux laptop Rw01]]
+[[RW01 "Road Warrior" linux laptop]]
 
 [[Fw01]]
 
