@@ -5,3 +5,9 @@
 `sudo firewall-cmd --reload`
 
 do not forget to reload the firewall and add the `--permanent` flag
+
+### Centos specific machines in the network
+
+[[Log01 (Centos)]]
+
+[[Web01 (Centos)]]
