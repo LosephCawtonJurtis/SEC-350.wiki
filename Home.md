@@ -11,3 +11,5 @@
 [[Fw01]]
 
 [[Centos tricks]]
+
+[[Logging notes]]
