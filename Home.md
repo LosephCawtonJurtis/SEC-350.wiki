@@ -10,6 +10,4 @@
 
 [[Fw01]]
 
-[[Log01 (Centos)]]
-
-[[Web01 (Centos)]]
+[[Centos Tips and tricks]]
