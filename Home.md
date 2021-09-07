@@ -10,4 +10,4 @@
 
 [[Fw01]]
 
-[[Centos Tips and tricks]]
+[[Centos tricks]]
