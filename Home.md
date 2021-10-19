@@ -13,3 +13,5 @@
 [[Centos tricks]]
 
 [[Logging notes]]
+
+[[Labs]]
