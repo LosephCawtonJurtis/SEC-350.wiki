@@ -69,6 +69,21 @@ now sign it from ca as directed below
 
 ![](https://user-images.githubusercontent.com/54682392/139928012-b1a9e270-34ff-4c3f-bb95-a12530f2693b.png)
 
+copy the cert file to the home directory and then convert it(for a reason) while in the home directory like this
+
+`openssl x509 -in web01.cert -out web01.cert`
+
+now back in mgmt retrieve the cert
+
+`scp joseph@172.16.150.12:/home/joseph/web01.cert .` <<< again stress on the period
+
+then push it back to web01
+
+`scp web01.cert joseph@172.16.50.5:` <<< one more time, colon
+
+
+
+
 
 
 
