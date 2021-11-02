@@ -10,3 +10,7 @@
 
 [[Lab 6]]
 
+## Time Warp
+### this is where my notes become less akin to dogshit.
+
+[[Lab 10 CA]]
