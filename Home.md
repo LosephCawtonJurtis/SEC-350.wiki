@@ -1,6 +1,8 @@
 ### Access vSphere: https://vcenter01.cyber.local/
 
-### Access ip assignments/passwords spread sheet: https://docs.google.com/spreadsheets/d/13TscwXTPDMZbWl0KO3qu4mLgk5xA7K0eHqFb7-4mDdQ/edit?usp=sharing
+### New Access ip Assignments: https://docs.google.com/spreadsheets/d/1KI3QgE45O0nUvlLEpW1bpzVgR5AzRdJtCA205b7SUHU/edit#gid=0
+
+OLD: Access ip assignments/passwords spread sheet: https://docs.google.com/spreadsheets/d/13TscwXTPDMZbWl0KO3qu4mLgk5xA7K0eHqFb7-4mDdQ/edit?usp=sharing
 
 ### view portal: https://viewportal.champlain.edu/
 
