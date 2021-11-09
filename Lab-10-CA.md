@@ -81,6 +81,23 @@ then push it back to web01
 
 `scp web01.cert joseph@172.16.50.5:` <<< one more time, colon
 
+next go back into ca01 and change directories to the one containing the cacert.pem file
+
+`cd /etc/pki/CA`
+
+convert and copy it to the home directory in one step
+
+`openssl x509 -in cacert.pem -out /home/joseph/cacert.pub`
+
+back on mgmt01
+
+`scp joseph@172.16.150.12:/home/harry/cacert.pub .`
+
+then move it to web01
+
+`scp cacert.pub joseph@172.16.50.5:` << do not for get the semicolon
+
+
 
 
 
