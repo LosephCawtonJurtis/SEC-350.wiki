@@ -1,3 +1,5 @@
+### [[Final study guide]]
+
 ### Access vSphere: https://vcenter01.cyber.local/
 
 ### New Access ip Assignments: https://docs.google.com/spreadsheets/d/1KI3QgE45O0nUvlLEpW1bpzVgR5AzRdJtCA205b7SUHU/edit#gid=0
