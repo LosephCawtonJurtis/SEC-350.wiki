@@ -48,6 +48,31 @@ Applocker
 ![](https://user-images.githubusercontent.com/54682392/145673510-1961ae52-793c-49a3-8213-b09c15e9901e.png)
 * limitations, does not provide protection against files already opened in memory for non-execute, not suitable for businesses where application installation is not centralized through an approval process
 
+VPN
+* uses corporate email, authentication, web, distributed file systems and shares, network resources
+* Use Cases/types, hosts-to-host, site-to-site, remote access
+1. site to site geographically seperated organization, establish a long term connection that makes site to site connectivitey transparent to end users(when someone in burlington accesses the montreal web sever)
+2. Remote access, teleworker who wants to access Exchange email just as if they were internall connected, access a terminal service session in order to use virtual corporate desktop, remote sysadmin who needs to access network management resources securely
+3. Host-to-Host not a common use case but can be done if you have a service(syslog or MySQL) you wish to secure between and app server and a remote database or log server and crypto is not baked in to those protocols.
+> user is somewhat aware of the encryption it is not transparent as they have to turn on the vpn
+* VPN types(actually this time) IPSEC based VPNs out of the box for windows, OSX CISCO, vyOS
+2. SSl Based BPNs openVPN, interesting example of tunnelling a lower level protocol over a higher level protocol
+![](https://user-images.githubusercontent.com/54682392/145676268-2a1e8e49-bded-4273-bd65-f0f6ab04d4d6.png)
+1.IPSECauthenticates or encrypts each ip packet, encapsulating security protocol, authentication header
+![](https://user-images.githubusercontent.com/54682392/145676306-bb059328-3b99-4ba8-83ad-329fa14821ef.png)
+Zeek
+* passive opensource network traffic analyzer. it is primarily a security monitor that inspects all traffic on a link in depth for signs of suspicious activity
+* Uses NSM, Intrusion Detection, Network Investigations, Developing Solutions, Research
+image of supported protocols and working<<<<<<<<<<<<<<<<<<<<
+* working details, by default when zeek sees network traffic using an application protocol it knows about, it will log the details of those transactions to a file with a .log extension
+* it also gives a mechanism to create custom logic for processing the transactions in the traffic it is examining
+* treats the actions taken by a protocol as a series of events for which you can register hendlers written in Zeek code
+* quick configs are located in $PREFIX/etc/node.cfg for monitoring interface, $PREFIX/etc/networks.cfg for configureing the monitored environment, and $PREFIX/etc/broctl.cfg for configuring the email address to receive messages and a desired log archival frequency
+* to use BroControl enter `broctl` then `[BroControl]> install` and `[BroControl]> start`
+* generated and stored logs are under $PREFIX/logs/current
+logs image<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+running image<<<<<<<<<<<<
+making the assumption here that for usit would be ens160 or whatever our network adapters are named
 
 
 
